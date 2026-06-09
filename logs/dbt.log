@@ -1,0 +1,103 @@
+[0m20:59:31.010887 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 20:59:31.102149 | 2c31ad82-0377-45bf-802c-cbe52107f297 ==============================
+[0m20:59:31.102149 [info ] [MainThread]: Running with dbt=1.11.11
+[0m20:59:31.103162 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Moiz\\.dbt', 'invocation_command': 'dbt init dbt_project', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:59:31.162104 [debug] [MainThread]: Starter project path: F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\dbt\include\starter_project
+[0m20:59:31.496397 [info ] [MainThread]: 
+Your new dbt project "dbt_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m20:59:31.498617 [info ] [MainThread]: Setting up your profile.
+[0m21:03:11.322680 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:03:11.324734 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:03:11.325675 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:07:57.205440 [error] [MainThread]: Encountered an error:
+
+[0m21:07:57.212566 [error] [MainThread]: Traceback (most recent call last):
+  File "F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\dbt\cli\main.py", line 488, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\dbt\task\init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\dbt\task\init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\click\termui.py", line 218, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\click\termui.py", line 201, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m21:07:57.215978 [debug] [MainThread]: Command `dbt init` failed at 21:07:57.215978 after 506.29 seconds
+[0m21:07:57.220282 [debug] [MainThread]: Flushing usage events
+[0m21:08:20.026245 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 21:08:20.191321 | 352a4c5e-8a42-4bff-96b3-f14dc9ab6bc6 ==============================
+[0m21:08:20.191321 [info ] [MainThread]: Running with dbt=1.11.11
+[0m21:08:20.193322 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Moiz\\.dbt', 'invocation_command': 'dbt init dbt_project', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:08:20.248883 [debug] [MainThread]: Starter project path: F:\Data-Engineering\Airflow-dbt-project\dbt-env\Lib\site-packages\dbt\include\starter_project
+[0m21:08:20.266520 [info ] [MainThread]: 
+Your new dbt project "dbt_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:08:20.268520 [info ] [MainThread]: Setting up your profile.
+[0m21:08:24.305250 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:08:24.306187 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:08:24.307264 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:12:52.398394 [info ] [MainThread]: Profile dbt_project written to C:\Users\Moiz\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m21:12:52.402033 [debug] [MainThread]: Command `dbt init` succeeded at 21:12:52.402033 after 272.45 seconds
+[0m21:12:52.403542 [debug] [MainThread]: Flushing usage events
+[0m19:13:36.343035 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 19:13:36.588805 | 186dcf45-8be1-4c85-a2e2-ffa4652dc0ef ==============================
+[0m19:13:36.588805 [info ] [MainThread]: Running with dbt=1.11.11
+[0m19:13:36.590806 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Moiz\\.dbt', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m19:13:36.592840 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path F:\Data-Engineering\Airflow-dbt-project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m19:13:36.593805 [debug] [MainThread]: Command `dbt run` failed at 19:13:36.593805 after 0.45 seconds
+[0m19:13:36.594839 [debug] [MainThread]: Flushing usage events
