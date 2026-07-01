@@ -1,0 +1,1 @@
+{"_invocation_id": "8cd27362-0dbf-4dc3-9e70-9f272d9b49c0", "linked": {"0": {"name": "source.my_dbt_project.snowflake_raw.ORDERS", "type": "source", "succ": [1]}, "1": {"name": "model.my_dbt_project.orders_stg", "type": "model"}}}

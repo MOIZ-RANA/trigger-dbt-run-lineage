@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: snowflake_raw       
+    database: airflow_dbt_db  
+    schema: airflow_dbt_schema
+    tables:
+      - name: ORDERS                 # The exact name of your raw table in Snowflake
+        description: "Raw order transactions from our source system."

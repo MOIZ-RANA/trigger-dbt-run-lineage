@@ -1,5 +1,6 @@
-services:
+version: '3.8'
 
+services:
   postgres:
     image: postgres:13
     environment:
@@ -10,7 +11,7 @@ services:
       - "5432:5432"
 
   airflow-webserver:
-    image: apache/airflow:2.10.0
+    build: .
     depends_on:
       - postgres
     ports:
@@ -19,28 +20,24 @@ services:
       AIRFLOW__CORE__EXECUTOR: LocalExecutor
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__WEBSERVER__SECRET_KEY: "super_secret_stable_key_for_local_dev"
     volumes:
       - ./dags:/opt/airflow/dags
       - ./dbt_project:/opt/airflow/dbt_project
     command: >
       bash -c "
-      airflow db migrate &&
-      airflow users create
-        --username admin
-        --password admin
-        --firstname Air
-        --lastname Flow
-        --role Admin
-        --email admin@example.com || true &&
-      airflow webserver
+      airflow db migrate;
+      airflow users create --username admin --password admin --firstname Air --lastname Flow --role Admin --email admin@example.com || true;
+      exec airflow webserver
       "
 
   airflow-scheduler:
-    image: apache/airflow:2.10.0
+    build: .
     depends_on:
       - postgres
     environment:
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
+      AIRFLOW__WEBSERVER__SECRET_KEY: "super_secret_stable_key_for_local_dev"
     volumes:
       - ./dags:/opt/airflow/dags
       - ./dbt_project:/opt/airflow/dbt_project

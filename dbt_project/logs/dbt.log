@@ -1,0 +1,462 @@
+[0m09:30:14.066140 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75880f497950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75880f817620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75881258d760>]}
+
+
+============================== 09:30:14.082557 | fc0102ad-63b6-4aec-ae96-9d79346eb8a2 ==============================
+[0m09:30:14.082557 [info ] [MainThread]: Running with dbt=1.11.11
+[0m09:30:14.084370 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'printer_width': '80', 'fail_fast': 'False', 'log_path': '/opt/airflow/dbt_project/logs', 'indirect_selection': 'eager', 'use_colors': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'warn_error': 'None', 'quiet': 'False', 'empty': 'False', 'version_check': 'True', 'write_json': 'True', 'introspect': 'True', 'invocation_command': 'dbt run --project-dir /opt/airflow/dbt_project --profiles-dir /opt/airflow/dbt_project', 'profiles_dir': '/opt/airflow/dbt_project', 'debug': 'False', 'static_parser': 'True', 'no_print': 'None', 'use_experimental_parser': 'False'}
+[0m09:30:14.096296 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Could not find profile named 'my_snowflake_profile'
+[0m09:30:14.100417 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.21410607, "process_in_blocks": "778", "process_kernel_time": 3.118292, "process_mem_max_rss": "107824", "process_out_blocks": "1960", "process_user_time": 3.723513}
+[0m09:30:14.101954 [debug] [MainThread]: Command `dbt run` failed at 09:30:14.101771 after 0.22 seconds
+[0m09:30:14.103254 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x758811749ee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75880f481ca0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75880f7e08f0>]}
+[0m09:30:14.104772 [debug] [MainThread]: Flushing usage events
+[0m09:30:15.804285 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:32:29.158634 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aefcf797e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aefcec8ccb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aefd0a61040>]}
+
+
+============================== 09:32:29.183941 | 83d412b0-63fc-45af-84c3-7339216e26bd ==============================
+[0m09:32:29.183941 [info ] [MainThread]: Running with dbt=1.11.11
+[0m09:32:29.185809 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'version_check': 'True', 'invocation_command': 'dbt run --project-dir /opt/airflow/dbt_project --profiles-dir /opt/airflow/dbt_project', 'introspect': 'True', 'write_json': 'True', 'profiles_dir': '/opt/airflow/dbt_project', 'log_path': '/opt/airflow/dbt_project/logs', 'no_print': 'None', 'partial_parse': 'True', 'printer_width': '80', 'quiet': 'False', 'cache_selected_only': 'False', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'fail_fast': 'False', 'indirect_selection': 'eager', 'empty': 'False', 'log_format': 'default', 'warn_error': 'None', 'static_parser': 'True'}
+[0m09:32:29.194105 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Could not find profile named 'my_snowflake_profile'
+[0m09:32:29.198740 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.19987747, "process_in_blocks": "2", "process_kernel_time": 1.649404, "process_mem_max_rss": "106544", "process_out_blocks": "0", "process_user_time": 3.818595}
+[0m09:32:29.200421 [debug] [MainThread]: Command `dbt run` failed at 09:32:29.200223 after 0.20 seconds
+[0m09:32:29.201652 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aefcf6c42f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aefce9e5b80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aefce83f5c0>]}
+[0m09:32:29.202876 [debug] [MainThread]: Flushing usage events
+[0m09:32:30.657667 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:53:43.929303 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b66fb6084a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b66faf10a10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b66fab3a3c0>]}
+
+
+============================== 09:53:43.943587 | 0c115496-e9ad-4bdf-898e-3721f977993f ==============================
+[0m09:53:43.943587 [info ] [MainThread]: Running with dbt=1.11.11
+[0m09:53:43.947722 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'log_path': '/opt/airflow/dbt_project/logs', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'printer_width': '80', 'invocation_command': 'dbt debug --profiles-dir .', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'target_path': 'None', 'fail_fast': 'False', 'warn_error': 'None', 'no_print': 'None', 'use_experimental_parser': 'False', 'profiles_dir': '.', 'introspect': 'True', 'use_colors': 'True', 'write_json': 'True', 'log_cache_events': 'False', 'version_check': 'True'}
+[0m09:53:43.976790 [info ] [MainThread]: dbt version: 1.11.11
+[0m09:53:43.984283 [info ] [MainThread]: python version: 3.12.5
+[0m09:53:43.991473 [info ] [MainThread]: python path: /home/airflow/.local/bin/python
+[0m09:53:43.996286 [info ] [MainThread]: os info: Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m09:53:45.187113 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m09:53:45.188625 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m09:53:45.190234 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m09:53:45.289877 [info ] [MainThread]: Using profiles dir at .
+[0m09:53:45.291631 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m09:53:45.294293 [info ] [MainThread]: Using dbt_project.yml file at /opt/airflow/dbt_project/dbt_project.yml
+[0m09:53:45.296491 [info ] [MainThread]: adapter type: snowflake
+[0m09:53:45.299094 [info ] [MainThread]: adapter version: 1.11.6
+[0m09:53:45.455575 [info ] [MainThread]: Configuration:
+[0m09:53:45.457490 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:53:45.459555 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m09:53:45.461486 [info ] [MainThread]: Required dependencies:
+[0m09:53:45.464526 [debug] [MainThread]: Executing "git --help"
+[0m09:53:45.470897 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m09:53:45.477573 [info ] [MainThread]: Connection:
+[0m09:53:45.481825 [info ] [MainThread]:   account: cngbvhz-cq40367
+[0m09:53:45.484762 [info ] [MainThread]:   user: MUHAMMADMOIZ
+[0m09:53:45.486544 [info ] [MainThread]:   database: airflow_dbt_db
+[0m09:53:45.488182 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m09:53:45.490066 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m09:53:45.494269 [info ] [MainThread]:   schema: airflow_dbt_schema
+[0m09:53:45.499309 [info ] [MainThread]:   authenticator: None
+[0m09:53:45.501679 [info ] [MainThread]:   oauth_client_id: None
+[0m09:53:45.504145 [info ] [MainThread]:   query_tag: None
+[0m09:53:45.506367 [info ] [MainThread]:   client_session_keep_alive: False
+[0m09:53:45.508358 [info ] [MainThread]:   host: None
+[0m09:53:45.511387 [info ] [MainThread]:   port: None
+[0m09:53:45.518118 [info ] [MainThread]:   proxy_host: None
+[0m09:53:45.521661 [info ] [MainThread]:   proxy_port: None
+[0m09:53:45.525372 [info ] [MainThread]:   protocol: None
+[0m09:53:45.529937 [info ] [MainThread]:   connect_retries: 1
+[0m09:53:45.532892 [info ] [MainThread]:   connect_timeout: None
+[0m09:53:45.536077 [info ] [MainThread]:   retry_on_database_errors: False
+[0m09:53:45.538024 [info ] [MainThread]:   retry_all: False
+[0m09:53:45.540175 [info ] [MainThread]:   insecure_mode: False
+[0m09:53:45.543629 [info ] [MainThread]:   reuse_connections: True
+[0m09:53:45.547482 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m09:53:45.550543 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m09:53:45.552774 [info ] [MainThread]: Registered adapter: snowflake=1.11.6
+[0m09:53:45.780484 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m09:53:45.851500 [debug] [MainThread]: Using snowflake connection "debug"
+[0m09:53:45.852741 [debug] [MainThread]: On debug: select 1 as id
+[0m09:53:45.853888 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:53:50.094413 [debug] [MainThread]: SQL status: SUCCESS 1 in 4.240 seconds
+[0m09:53:50.100722 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m09:53:50.104581 [info ] [MainThread]: [31m1 check failed:[0m
+[0m09:53:50.107680 [info ] [MainThread]: Error from git --help: User does not have permissions for this command: "git"
+
+[0m09:53:50.113006 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 6.2839036, "process_in_blocks": "1547", "process_kernel_time": 2.089064, "process_mem_max_rss": "226264", "process_out_blocks": "6632", "process_user_time": 5.068814}
+[0m09:53:50.116974 [debug] [MainThread]: Command `dbt debug` failed at 09:53:50.116649 after 6.29 seconds
+[0m09:53:50.123041 [debug] [MainThread]: Connection 'debug' was left open.
+[0m09:53:50.126595 [debug] [MainThread]: On debug: Close
+[0m09:53:50.788917 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b66f9d969c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b66e2469790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b66e1f74a40>]}
+[0m09:53:50.790851 [debug] [MainThread]: Flushing usage events
+[0m09:53:52.222617 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:57:14.053352 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2c95d1880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2ca06cec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2c871cb00>]}
+
+
+============================== 09:57:14.062034 | 4876517b-3a1d-4ec0-84c5-5534e0adb150 ==============================
+[0m09:57:14.062034 [info ] [MainThread]: Running with dbt=1.11.11
+[0m09:57:14.064179 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'partial_parse': 'True', 'static_parser': 'True', 'quiet': 'False', 'indirect_selection': 'eager', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'fail_fast': 'False', 'empty': 'False', 'warn_error': 'None', 'log_path': 'logs', 'use_experimental_parser': 'False', 'no_print': 'None', 'invocation_command': 'dbt run --project-dir . --profiles-dir .', 'debug': 'False', 'log_cache_events': 'False', 'version_check': 'True', 'target_path': 'None', 'profiles_dir': '.'}
+[0m09:57:14.745538 [error] [MainThread]: Encountered an error:
+
+[0m09:57:14.770176 [error] [MainThread]: Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/cli/requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/cli/requires.py", line 272, in wrapper
+    profile = load_profile(flags.PROJECT_DIR, flags.VARS, flags.PROFILE, flags.TARGET, threads)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/config/runtime.py", line 79, in load_profile
+    profile = Profile.render(
+              ^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/config/profile.py", line 404, in render
+    return cls.from_raw_profiles(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/config/profile.py", line 370, in from_raw_profiles
+    return cls.from_raw_profile_info(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/config/profile.py", line 326, in from_raw_profile_info
+    credentials: Credentials = cls._credentials_from_profile(
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/config/profile.py", line 150, in _credentials_from_profile
+    cls = load_plugin(typename)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/adapters/factory.py", line 239, in load_plugin
+    return FACTORY.load_plugin(name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/adapters/factory.py", line 68, in load_plugin
+    mod: Any = import_module("." + name, "dbt.adapters")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/adapters/snowflake/__init__.py", line 3, in <module>
+    from dbt.adapters.snowflake.connections import SnowflakeConnectionManager
+  File "/home/airflow/.local/lib/python3.12/site-packages/dbt/adapters/snowflake/connections.py", line 25, in <module>
+    import snowflake.connector
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/__init__.py", line 19, in <module>
+    from .connection import SnowflakeConnection
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/connection.py", line 53, in <module>
+    from .auth import (
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/auth/__init__.py", line 3, in <module>
+    from ._auth import Auth, get_public_key_fingerprint, get_token_from_private_key
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/auth/_auth.py", line 25, in <module>
+    from ..compat import urlencode
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/compat.py", line 15, in <module>
+    from . import constants
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/constants.py", line 8, in <module>
+    from .options import pyarrow as pa
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/options.py", line 176, in <module>
+    pandas, pyarrow, installed_pandas = _import_or_missing_pandas_option()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/options.py", line 97, in _import_or_missing_pandas_option
+    pandas = importlib.import_module("pandas")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pandas/__init__.py", line 139, in <module>
+    from pandas.io.api import (
+  File "/home/airflow/.local/lib/python3.12/site-packages/pandas/io/api.py", line 6, in <module>
+    from pandas.io.excel import (
+  File "/home/airflow/.local/lib/python3.12/site-packages/pandas/io/excel/__init__.py", line 1, in <module>
+    from pandas.io.excel._base import (
+  File "/home/airflow/.local/lib/python3.12/site-packages/pandas/io/excel/_base.py", line 943, in <module>
+    class ExcelWriter(Generic[_WorkbookT], metaclass=abc.ABCMeta):
+  File "<frozen abc>", line 105, in __new__
+KeyboardInterrupt
+
+[0m09:57:14.775061 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.83076304, "process_in_blocks": "2", "process_kernel_time": 0.587, "process_mem_max_rss": "189928", "process_out_blocks": "0", "process_user_time": 3.178586}
+[0m09:57:14.777127 [debug] [MainThread]: Command `dbt run` failed at 09:57:14.776829 after 0.83 seconds
+[0m09:57:14.778860 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2c7b0a660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2b47d11f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2b47a90a0>]}
+[0m09:57:14.780591 [debug] [MainThread]: Flushing usage events
+[0m09:57:16.093550 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:58:09.341017 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x722464fac1a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x722465462330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7224644b2570>]}
+
+
+============================== 09:58:09.349122 | 4883f765-d81c-45d4-80fb-91b577b7a971 ==============================
+[0m09:58:09.349122 [info ] [MainThread]: Running with dbt=1.11.11
+[0m09:58:09.351905 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'invocation_command': 'dbt run --project-dir . --profiles-dir .', 'use_colors': 'True', 'no_print': 'None', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'debug': 'False', 'indirect_selection': 'eager', 'empty': 'False', 'target_path': 'None', 'write_json': 'True', 'profiles_dir': '.', 'printer_width': '80', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'quiet': 'False', 'fail_fast': 'False', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'log_path': 'logs', 'introspect': 'True', 'static_parser': 'True'}
+[0m09:58:10.209105 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m09:58:10.210593 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m09:58:10.211955 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m09:58:10.646195 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4883f765-d81c-45d4-80fb-91b577b7a971', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72244b814500>]}
+[0m09:58:10.727445 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '4883f765-d81c-45d4-80fb-91b577b7a971', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x722463525cd0>]}
+[0m09:58:10.729192 [info ] [MainThread]: Registered adapter: snowflake=1.11.6
+[0m09:58:10.946368 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m09:58:10.951587 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m09:58:10.953319 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '4883f765-d81c-45d4-80fb-91b577b7a971', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7224636d7710>]}
+[0m09:58:13.096055 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '4883f765-d81c-45d4-80fb-91b577b7a971', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72244a85c950>]}
+[0m09:58:13.329560 [debug] [MainThread]: Wrote artifact WritableManifest to ./target/manifest.json
+[0m09:58:13.340610 [debug] [MainThread]: Wrote artifact SemanticManifest to ./target/semantic_manifest.json
+[0m09:58:13.374333 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '4883f765-d81c-45d4-80fb-91b577b7a971', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72244a0d2c00>]}
+[0m09:58:13.376116 [info ] [MainThread]: Found 1 model, 1 source, 537 macros
+[0m09:58:13.377947 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '4883f765-d81c-45d4-80fb-91b577b7a971', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72244a85f530>]}
+[0m09:58:13.383249 [info ] [MainThread]: 
+[0m09:58:13.385664 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m09:58:13.391991 [info ] [MainThread]: 
+[0m09:58:13.397968 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m09:58:13.401067 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_airflow_dbt_db'
+[0m09:58:13.466359 [debug] [ThreadPool]: Using snowflake connection "list_airflow_dbt_db"
+[0m09:58:13.467636 [debug] [ThreadPool]: On list_airflow_dbt_db: show terse schemas in database airflow_dbt_db
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "my_snowflake_profile", "target_name": "dev", "connection_name": "list_airflow_dbt_db"} */
+[0m09:58:13.468768 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m09:58:16.317030 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 2.848 seconds
+[0m09:58:16.326041 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_airflow_dbt_db, now list_airflow_dbt_db_airflow_dbt_schema)
+[0m09:58:16.357611 [debug] [ThreadPool]: Using snowflake connection "list_airflow_dbt_db_airflow_dbt_schema"
+[0m09:58:16.359181 [debug] [ThreadPool]: On list_airflow_dbt_db_airflow_dbt_schema: show objects in airflow_dbt_db.airflow_dbt_schema
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "my_snowflake_profile", "target_name": "dev", "connection_name": "list_airflow_dbt_db_airflow_dbt_schema"} */;
+[0m09:58:18.153156 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 1.792 seconds
+[0m09:58:18.165130 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '4883f765-d81c-45d4-80fb-91b577b7a971', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72244a063200>]}
+[0m09:58:18.175229 [debug] [Thread-2 (]: Began running node model.my_dbt_project.orders_stg
+[0m09:58:18.177063 [info ] [Thread-2 (]: 1 of 1 START sql table model airflow_dbt_schema.orders_stg ..................... [RUN]
+[0m09:58:18.179386 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_airflow_dbt_db_airflow_dbt_schema, now model.my_dbt_project.orders_stg)
+[0m09:58:18.181813 [debug] [Thread-2 (]: Began compiling node model.my_dbt_project.orders_stg
+[0m09:58:18.195849 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_dbt_project.orders_stg"
+[0m09:58:18.228240 [debug] [Thread-2 (]: Began executing node model.my_dbt_project.orders_stg
+[0m09:58:18.320374 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_dbt_project.orders_stg"
+[0m09:58:18.338293 [debug] [Thread-2 (]: Using snowflake connection "model.my_dbt_project.orders_stg"
+[0m09:58:18.339959 [debug] [Thread-2 (]: On model.my_dbt_project.orders_stg: create or replace transient table airflow_dbt_db.airflow_dbt_schema.orders_stg
+    
+    
+    
+    as (
+
+with source_data as (
+    select 
+        OrderID as order_id,
+        CustomerID,
+        Product AS product_name,
+        Quantity AS Qty,
+        Amount,
+        OrderDate AS order_date
+    from airflow_dbt_db.airflow_dbt_schema.ORDERS
+)
+
+select * from source_data
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "my_snowflake_profile", "target_name": "dev", "node_id": "model.my_dbt_project.orders_stg"} */;
+[0m09:58:23.582835 [debug] [Thread-2 (]: SQL status: SUCCESS 25 in 5.241 seconds
+[0m09:58:23.621761 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '4883f765-d81c-45d4-80fb-91b577b7a971', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x722463526a80>]}
+[0m09:58:23.623654 [info ] [Thread-2 (]: 1 of 1 OK created sql table model airflow_dbt_schema.orders_stg ................ [[32mSUCCESS 25[0m in 5.44s]
+[0m09:58:23.626106 [debug] [Thread-2 (]: Finished running node model.my_dbt_project.orders_stg
+[0m09:58:23.629523 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m09:58:23.630892 [debug] [MainThread]: Connection 'model.my_dbt_project.orders_stg' was left open.
+[0m09:58:23.632351 [debug] [MainThread]: On model.my_dbt_project.orders_stg: Close
+[0m09:58:24.196832 [info ] [MainThread]: 
+[0m09:58:24.199192 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 10.80 seconds (10.80s).
+[0m09:58:24.202567 [debug] [MainThread]: Command end result
+[0m09:58:24.319327 [debug] [MainThread]: Wrote artifact WritableManifest to ./target/manifest.json
+[0m09:58:24.327959 [debug] [MainThread]: Wrote artifact SemanticManifest to ./target/semantic_manifest.json
+[0m09:58:24.340961 [debug] [MainThread]: Wrote artifact RunExecutionResult to ./target/run_results.json
+[0m09:58:24.342637 [info ] [MainThread]: 
+[0m09:58:24.344690 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m09:58:24.346936 [info ] [MainThread]: 
+[0m09:58:24.349400 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m09:58:24.353199 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 15.103788, "process_in_blocks": "37", "process_kernel_time": 0.996454, "process_mem_max_rss": "235488", "process_out_blocks": "16", "process_user_time": 6.561334}
+[0m09:58:24.355632 [debug] [MainThread]: Command `dbt run` succeeded at 09:58:24.355194 after 15.11 seconds
+[0m09:58:24.358452 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72246366a780>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72244a7fb230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72244ab6fa70>]}
+[0m09:58:24.360422 [debug] [MainThread]: Flushing usage events
+[0m09:58:26.859004 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:08:05.291377 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310e053a9f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310e11ee630>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310df6b75f0>]}
+
+
+============================== 10:08:05.303503 | 3d722667-ff33-4193-aa04-6a0b412029d7 ==============================
+[0m10:08:05.303503 [info ] [MainThread]: Running with dbt=1.11.11
+[0m10:08:05.305059 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'write_json': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'log_path': '/opt/airflow/dbt_project/logs', 'quiet': 'False', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'invocation_command': 'dbt run --project-dir /opt/airflow/dbt_project --profiles-dir /opt/airflow/dbt_project', 'profiles_dir': '/opt/airflow/dbt_project', 'indirect_selection': 'eager', 'warn_error': 'None', 'empty': 'False', 'version_check': 'True', 'log_cache_events': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'target_path': 'None'}
+[0m10:08:09.058550 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m10:08:09.059733 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m10:08:09.061254 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m10:08:09.483983 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3d722667-ff33-4193-aa04-6a0b412029d7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310cd035af0>]}
+[0m10:08:09.607202 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3d722667-ff33-4193-aa04-6a0b412029d7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310c6a223f0>]}
+[0m10:08:09.610234 [info ] [MainThread]: Registered adapter: snowflake=1.11.6
+[0m10:08:09.872093 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m10:08:10.124251 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m10:08:10.125547 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m10:08:10.126646 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m10:08:10.203319 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3d722667-ff33-4193-aa04-6a0b412029d7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310c5a23d40>]}
+[0m10:08:10.401201 [debug] [MainThread]: Wrote artifact WritableManifest to /opt/airflow/dbt_project/target/manifest.json
+[0m10:08:10.410066 [debug] [MainThread]: Wrote artifact SemanticManifest to /opt/airflow/dbt_project/target/semantic_manifest.json
+[0m10:08:10.449865 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3d722667-ff33-4193-aa04-6a0b412029d7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310c583a7b0>]}
+[0m10:08:10.452544 [info ] [MainThread]: Found 1 model, 1 source, 537 macros
+[0m10:08:10.454693 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3d722667-ff33-4193-aa04-6a0b412029d7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310c581aa20>]}
+[0m10:08:10.458822 [info ] [MainThread]: 
+[0m10:08:10.461166 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m10:08:10.463028 [info ] [MainThread]: 
+[0m10:08:10.465201 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m10:08:10.470783 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_airflow_dbt_db'
+[0m10:08:10.612830 [debug] [ThreadPool]: Using snowflake connection "list_airflow_dbt_db"
+[0m10:08:10.614165 [debug] [ThreadPool]: On list_airflow_dbt_db: show terse schemas in database airflow_dbt_db
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "my_snowflake_profile", "target_name": "dev", "connection_name": "list_airflow_dbt_db"} */
+[0m10:08:10.615414 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m10:08:20.347869 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 9.732 seconds
+[0m10:08:20.361635 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_airflow_dbt_db, now list_airflow_dbt_db_airflow_dbt_schema)
+[0m10:08:20.391387 [debug] [ThreadPool]: Using snowflake connection "list_airflow_dbt_db_airflow_dbt_schema"
+[0m10:08:20.392886 [debug] [ThreadPool]: On list_airflow_dbt_db_airflow_dbt_schema: show objects in airflow_dbt_db.airflow_dbt_schema
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "my_snowflake_profile", "target_name": "dev", "connection_name": "list_airflow_dbt_db_airflow_dbt_schema"} */;
+[0m10:08:20.781495 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.387 seconds
+[0m10:08:20.789061 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3d722667-ff33-4193-aa04-6a0b412029d7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310dfae9760>]}
+[0m10:08:20.806294 [debug] [Thread-2 (]: Began running node model.my_dbt_project.orders_stg
+[0m10:08:20.809488 [info ] [Thread-2 (]: 1 of 1 START sql table model airflow_dbt_schema.orders_stg ..................... [RUN]
+[0m10:08:20.811858 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_airflow_dbt_db_airflow_dbt_schema, now model.my_dbt_project.orders_stg)
+[0m10:08:20.813447 [debug] [Thread-2 (]: Began compiling node model.my_dbt_project.orders_stg
+[0m10:08:20.825870 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_dbt_project.orders_stg"
+[0m10:08:20.835394 [debug] [Thread-2 (]: Began executing node model.my_dbt_project.orders_stg
+[0m10:08:20.877497 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_dbt_project.orders_stg"
+[0m10:08:20.887870 [debug] [Thread-2 (]: Using snowflake connection "model.my_dbt_project.orders_stg"
+[0m10:08:20.890116 [debug] [Thread-2 (]: On model.my_dbt_project.orders_stg: create or replace transient table airflow_dbt_db.airflow_dbt_schema.orders_stg
+    
+    
+    
+    as (
+
+with source_data as (
+    select 
+        OrderID as order_id,
+        CustomerID,
+        Product AS product_name,
+        Quantity AS Qty,
+        Amount,
+        OrderDate AS order_date
+    from airflow_dbt_db.airflow_dbt_schema.ORDERS
+)
+
+select * from source_data
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "my_snowflake_profile", "target_name": "dev", "node_id": "model.my_dbt_project.orders_stg"} */;
+[0m10:08:22.140782 [debug] [Thread-2 (]: SQL status: SUCCESS 25 in 1.249 seconds
+[0m10:08:22.191672 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3d722667-ff33-4193-aa04-6a0b412029d7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310de653710>]}
+[0m10:08:22.193431 [info ] [Thread-2 (]: 1 of 1 OK created sql table model airflow_dbt_schema.orders_stg ................ [[32mSUCCESS 25[0m in 1.38s]
+[0m10:08:22.195308 [debug] [Thread-2 (]: Finished running node model.my_dbt_project.orders_stg
+[0m10:08:22.198319 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m10:08:22.199626 [debug] [MainThread]: Connection 'model.my_dbt_project.orders_stg' was left open.
+[0m10:08:22.201021 [debug] [MainThread]: On model.my_dbt_project.orders_stg: Close
+[0m10:08:22.755647 [info ] [MainThread]: 
+[0m10:08:22.761272 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 12.29 seconds (12.29s).
+[0m10:08:22.766525 [debug] [MainThread]: Command end result
+[0m10:08:22.934866 [debug] [MainThread]: Wrote artifact WritableManifest to /opt/airflow/dbt_project/target/manifest.json
+[0m10:08:22.945444 [debug] [MainThread]: Wrote artifact SemanticManifest to /opt/airflow/dbt_project/target/semantic_manifest.json
+[0m10:08:22.966274 [debug] [MainThread]: Wrote artifact RunExecutionResult to /opt/airflow/dbt_project/target/run_results.json
+[0m10:08:22.968390 [info ] [MainThread]: 
+[0m10:08:22.972845 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m10:08:22.974887 [info ] [MainThread]: 
+[0m10:08:22.977090 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m10:08:22.980153 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 17.816807, "process_in_blocks": "1166", "process_kernel_time": 3.44728, "process_mem_max_rss": "237848", "process_out_blocks": "28896", "process_user_time": 8.696457}
+[0m10:08:22.982535 [debug] [MainThread]: Command `dbt run` succeeded at 10:08:22.982269 after 17.82 seconds
+[0m10:08:22.985228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310dfb0ef90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310df6fb680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7310e09d1a30>]}
+[0m10:08:22.988719 [debug] [MainThread]: Flushing usage events
+[0m10:08:24.200883 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:18:47.888983 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743c13b47d70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743c1434f350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743c13c7ee40>]}
+
+
+============================== 10:18:47.901191 | 8cd27362-0dbf-4dc3-9e70-9f272d9b49c0 ==============================
+[0m10:18:47.901191 [info ] [MainThread]: Running with dbt=1.11.11
+[0m10:18:47.902955 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'quiet': 'False', 'use_experimental_parser': 'False', 'write_json': 'True', 'partial_parse': 'True', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'log_path': '/opt/airflow/dbt_project/logs', 'printer_width': '80', 'fail_fast': 'False', 'target_path': 'None', 'debug': 'False', 'version_check': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --project-dir /opt/airflow/dbt_project --profiles-dir /opt/airflow/dbt_project', 'profiles_dir': '/opt/airflow/dbt_project', 'no_print': 'None', 'log_cache_events': 'False', 'empty': 'False'}
+[0m10:18:49.121284 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m10:18:49.122686 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m10:18:49.124035 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m10:18:49.466453 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8cd27362-0dbf-4dc3-9e70-9f272d9b49c0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743c13b68830>]}
+[0m10:18:49.558649 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8cd27362-0dbf-4dc3-9e70-9f272d9b49c0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743c019df4a0>]}
+[0m10:18:49.560487 [info ] [MainThread]: Registered adapter: snowflake=1.11.6
+[0m10:18:49.806049 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m10:18:50.181689 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m10:18:50.182983 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m10:18:50.184189 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m10:18:50.230035 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8cd27362-0dbf-4dc3-9e70-9f272d9b49c0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743bfa38f5f0>]}
+[0m10:18:50.446685 [debug] [MainThread]: Wrote artifact WritableManifest to /opt/airflow/dbt_project/target/manifest.json
+[0m10:18:50.465727 [debug] [MainThread]: Wrote artifact SemanticManifest to /opt/airflow/dbt_project/target/semantic_manifest.json
+[0m10:18:50.532057 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '8cd27362-0dbf-4dc3-9e70-9f272d9b49c0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743bfa1c2360>]}
+[0m10:18:50.533794 [info ] [MainThread]: Found 1 model, 1 source, 537 macros
+[0m10:18:50.535628 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8cd27362-0dbf-4dc3-9e70-9f272d9b49c0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743bfb3667b0>]}
+[0m10:18:50.539315 [info ] [MainThread]: 
+[0m10:18:50.541917 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m10:18:50.543762 [info ] [MainThread]: 
+[0m10:18:50.546546 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m10:18:50.550559 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_airflow_dbt_db'
+[0m10:18:50.639293 [debug] [ThreadPool]: Using snowflake connection "list_airflow_dbt_db"
+[0m10:18:50.641890 [debug] [ThreadPool]: On list_airflow_dbt_db: show terse schemas in database airflow_dbt_db
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "my_snowflake_profile", "target_name": "dev", "connection_name": "list_airflow_dbt_db"} */
+[0m10:18:50.643678 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m10:18:55.274992 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 4.631 seconds
+[0m10:18:55.289326 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_airflow_dbt_db, now list_airflow_dbt_db_airflow_dbt_schema)
+[0m10:18:55.314618 [debug] [ThreadPool]: Using snowflake connection "list_airflow_dbt_db_airflow_dbt_schema"
+[0m10:18:55.316360 [debug] [ThreadPool]: On list_airflow_dbt_db_airflow_dbt_schema: show objects in airflow_dbt_db.airflow_dbt_schema
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "my_snowflake_profile", "target_name": "dev", "connection_name": "list_airflow_dbt_db_airflow_dbt_schema"} */;
+[0m10:18:55.680055 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 0.362 seconds
+[0m10:18:55.692212 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8cd27362-0dbf-4dc3-9e70-9f272d9b49c0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743bfa7a1d30>]}
+[0m10:18:55.708978 [debug] [Thread-2 (]: Began running node model.my_dbt_project.orders_stg
+[0m10:18:55.711908 [info ] [Thread-2 (]: 1 of 1 START sql table model airflow_dbt_schema.orders_stg ..................... [RUN]
+[0m10:18:55.715054 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_airflow_dbt_db_airflow_dbt_schema, now model.my_dbt_project.orders_stg)
+[0m10:18:55.719538 [debug] [Thread-2 (]: Began compiling node model.my_dbt_project.orders_stg
+[0m10:18:55.747732 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_dbt_project.orders_stg"
+[0m10:18:55.769293 [debug] [Thread-2 (]: Began executing node model.my_dbt_project.orders_stg
+[0m10:18:55.811173 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_dbt_project.orders_stg"
+[0m10:18:55.831774 [debug] [Thread-2 (]: Using snowflake connection "model.my_dbt_project.orders_stg"
+[0m10:18:55.833052 [debug] [Thread-2 (]: On model.my_dbt_project.orders_stg: create or replace transient table airflow_dbt_db.airflow_dbt_schema.orders_stg
+    
+    
+    
+    as (
+
+with source_data as (
+    select 
+        OrderID as order_id,
+        CustomerID,
+        Product AS product_name,
+        Quantity AS Qty,
+        Amount,
+        OrderDate AS order_date
+    from airflow_dbt_db.airflow_dbt_schema.ORDERS
+)
+
+select * from source_data
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "my_snowflake_profile", "target_name": "dev", "node_id": "model.my_dbt_project.orders_stg"} */;
+[0m10:18:57.625743 [debug] [Thread-2 (]: SQL status: SUCCESS 25 in 1.791 seconds
+[0m10:18:57.679798 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8cd27362-0dbf-4dc3-9e70-9f272d9b49c0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743c143a0710>]}
+[0m10:18:57.681936 [info ] [Thread-2 (]: 1 of 1 OK created sql table model airflow_dbt_schema.orders_stg ................ [[32mSUCCESS 25[0m in 1.96s]
+[0m10:18:57.685857 [debug] [Thread-2 (]: Finished running node model.my_dbt_project.orders_stg
+[0m10:18:57.689635 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m10:18:57.690827 [debug] [MainThread]: Connection 'model.my_dbt_project.orders_stg' was left open.
+[0m10:18:57.692054 [debug] [MainThread]: On model.my_dbt_project.orders_stg: Close
+[0m10:18:58.313220 [info ] [MainThread]: 
+[0m10:18:58.317016 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 7.77 seconds (7.77s).
+[0m10:18:58.319494 [debug] [MainThread]: Command end result
+[0m10:18:58.416773 [debug] [MainThread]: Wrote artifact WritableManifest to /opt/airflow/dbt_project/target/manifest.json
+[0m10:18:58.425155 [debug] [MainThread]: Wrote artifact SemanticManifest to /opt/airflow/dbt_project/target/semantic_manifest.json
+[0m10:18:58.461827 [debug] [MainThread]: Wrote artifact RunExecutionResult to /opt/airflow/dbt_project/target/run_results.json
+[0m10:18:58.463387 [info ] [MainThread]: 
+[0m10:18:58.466216 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m10:18:58.467779 [info ] [MainThread]: 
+[0m10:18:58.469498 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m10:18:58.472806 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 10.729009, "process_in_blocks": "1166", "process_kernel_time": 1.333269, "process_mem_max_rss": "230168", "process_out_blocks": "16", "process_user_time": 5.416906}
+[0m10:18:58.474557 [debug] [MainThread]: Command `dbt run` succeeded at 10:18:58.474184 after 10.73 seconds
+[0m10:18:58.476007 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743c13b324b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743c13c7ee40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x743c12ea5a90>]}
+[0m10:18:58.477601 [debug] [MainThread]: Flushing usage events
+[0m10:18:59.746243 [debug] [MainThread]: An error was encountered while trying to flush usage events
