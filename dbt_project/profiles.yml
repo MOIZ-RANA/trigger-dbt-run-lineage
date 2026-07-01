@@ -3,7 +3,7 @@ my_snowflake_profile:
     dev:
       account: cngbvhz-cq40367
       database: airflow_dbt_db
-      password: 03427234000(Moiz)?
+      password: 0****?
       role: ACCOUNTADMIN
       schema: airflow_dbt_schema
       threads: 1
